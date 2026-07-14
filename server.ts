@@ -10,7 +10,7 @@ import { jiraConfigured, getJiraStatus, fetchIssues } from "./lib/jira";
 import { routeQuery } from "./lib/router";
 
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT ?? "3100");
 
 app.use(express.json());
 

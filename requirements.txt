@@ -98,10 +98,10 @@
 # 6. RUN
 # =============================================================================
 #     npm install
-#     npm run dev            # dev server at http://localhost:3000
+#     npm run dev            # dev server at http://localhost:3100
 #   or, for production:
 #     npm run build
 #     npm start
 #
 # Health/status check once running:
-#     curl http://localhost:3000/api/health
+#     curl http://localhost:3100/api/health

@@ -61,7 +61,7 @@ cp .env.example .env
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
+npm run dev        # http://localhost:3100
 ```
 
 Production build:
@@ -73,8 +73,8 @@ npm start
 
 ## Health check
 
-Visit `http://localhost:3000/api/health` to see live Ollama, MongoDB, and Jira
-connection status.
+Visit `http://localhost:3100/api/health` to see live Ollama, MongoDB, and Jira
+connection status. (Port is configurable via `PORT` in `.env`.)
 
 ## Read-only access (important)
 
