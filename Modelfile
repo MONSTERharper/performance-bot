@@ -1,0 +1,18 @@
+# Optional Ollama Modelfile for the Performance Bot router.
+#
+# NOTE: You usually do NOT need this. The backend (lib/router.ts) injects the
+# strict routing SYSTEM prompt + the constrained tools schema at request time,
+# and uses a SEPARATE analytical prompt for the answer phase. Baking the router
+# rules into the model here would incorrectly apply them to the answer phase too.
+#
+# This file only pins runtime tuning. To use it on the target machine:
+#     ollama pull qwen3:32b
+#     ollama create performance-bot -f Modelfile
+#     # then set OLLAMA_MODEL=performance-bot in .env
+
+FROM qwen3:32b
+
+# Deterministic-leaning default; the server overrides per phase
+# (0.1 for routing, ~0.7 for the analytical answer).
+PARAMETER temperature 0.1
+PARAMETER num_ctx 8192

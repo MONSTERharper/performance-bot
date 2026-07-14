@@ -1,0 +1,14 @@
+{
+  "_comment": "Roster mapping site/customer names to Jira Organizations for the query_jsm_tickets tool. Two shapes are supported. Simple: \"Alias\": \"Exact Jira Org Name\". Rich (below): the entry key, \"jira_org\", and any non-null \"mongo_site_key\" all resolve to the org; \"mongo_site_key\" links the Jira org to the MongoDB site_key so JSM tickets can be tied to scanner/perf data. Copy to org_reference.json. Remove the _comment key in your real file.",
+  "Cleveland Clinic": {
+    "id": 275,
+    "jira_org": "Cleveland Clinic",
+    "mongo_site_key": "cleveland-clinic--cleveland--001"
+  },
+  "Moffitt Cancer Center": {
+    "id": 1441,
+    "jira_org": "Moffitt Cancer Center",
+    "mongo_site_key": "moffit--tampa--001"
+  },
+  "Leidos": "Leidos"
+}

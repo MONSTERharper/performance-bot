@@ -1,0 +1,392 @@
+{
+  "Techcyte FDA Mayo Cyto": {
+    "id": 34,
+    "jira_org": "Techcyte FDA Mayo Cyto",
+    "mongo_site_key": null
+  },
+  "Leidos": {
+    "id": 38,
+    "jira_org": "Leidos",
+    "mongo_site_key": null
+  },
+  "Pramana Cambridge": {
+    "id": 31,
+    "jira_org": "Pramana Cambridge",
+    "mongo_site_key": null
+  },
+  "Ironmountain Freehold": {
+    "id": 10,
+    "jira_org": "Ironmountain Freehold",
+    "mongo_site_key": "ironmountain--freehold--001"
+  },
+  "Techcyte Mayo Bacti": {
+    "id": 19,
+    "jira_org": "Techcyte Mayo Bacti",
+    "mongo_site_key": null
+  },
+  "Mayo Rochester Lab2": {
+    "id": 20,
+    "jira_org": "Mayo Rochester Lab2",
+    "mongo_site_key": "mayo--rochester--001"
+  },
+  "Mayo JAX": {
+    "id": 23,
+    "jira_org": "Mayo JAX",
+    "mongo_site_key": "mayo--jacksonville--002"
+  },
+  "Histowiz": {
+    "id": 9,
+    "jira_org": "Histowiz",
+    "mongo_site_key": "histowiz--new-york--001"
+  },
+  "Mayo Bacti": {
+    "id": 407,
+    "jira_org": "Mayo Bacti",
+    "mongo_site_key": null
+  },
+  "Pramana Evals": {
+    "id": 17,
+    "jira_org": "Pramana Evals",
+    "mongo_site_key": null
+  },
+  "Mayo RST Cyto": {
+    "id": 12,
+    "jira_org": "Mayo RST Cyto",
+    "mongo_site_key": null
+  },
+  "VUMC": {
+    "id": 30,
+    "jira_org": "VUMC",
+    "mongo_site_key": "vumc--nashville--001"
+  },
+  "Techcyte Apacor": {
+    "id": 28,
+    "jira_org": "Techcyte Apacor",
+    "mongo_site_key": null
+  },
+  "Pathology Institute": {
+    "id": 44,
+    "jira_org": "Pathology Institute",
+    "mongo_site_key": null
+  },
+  "Ironmountain Earth City": {
+    "id": 11,
+    "jira_org": "Ironmountain Earth City",
+    "mongo_site_key": "iron-mountain--earth-city--001"
+  },
+  "Dr. Bastaki": {
+    "id": 25,
+    "jira_org": "Dr. Bastaki",
+    "mongo_site_key": null
+  },
+  "Techcyte Mayo Parasitology": {
+    "id": 77,
+    "jira_org": "Techcyte Mayo Parasitology",
+    "mongo_site_key": null
+  },
+  "Mayo Frozen": {
+    "id": 13,
+    "jira_org": "Mayo Frozen",
+    "mongo_site_key": null
+  },
+  "Techcyte Labcorp": {
+    "id": 14,
+    "jira_org": "Techcyte Labcorp",
+    "mongo_site_key": null
+  },
+  "Techcyte BD EU": {
+    "id": 36,
+    "jira_org": "Techcyte BD EU",
+    "mongo_site_key": "bd-lab--heidelberg--001"
+  },
+  "Techcyte ARUP Parasitology": {
+    "id": 24,
+    "jira_org": "Techcyte ARUP Parasitology",
+    "mongo_site_key": null
+  },
+  "Pramana BLR": {
+    "id": 42,
+    "jira_org": "Pramana BLR",
+    "mongo_site_key": null
+  },
+  "Splice Histology": {
+    "id": 32,
+    "jira_org": "Splice Histology",
+    "mongo_site_key": "splice--worcester--001"
+  },
+  "Techcyte Tyrolpath": {
+    "id": 33,
+    "jira_org": "Techcyte Tyrolpath",
+    "mongo_site_key": "techcyte--tyrolpath-cytology--zams--005"
+  },
+  "Techyte BRS": {
+    "id": 110,
+    "jira_org": "Techyte BRS",
+    "mongo_site_key": null
+  },
+  "Techcyte EU HQ": {
+    "id": 26,
+    "jira_org": "Techcyte EU HQ",
+    "mongo_site_key": null
+  },
+  "Techcyte NA HQ": {
+    "id": 16,
+    "jira_org": "Techcyte NA HQ",
+    "mongo_site_key": "techcyte--salt-lake-city--001"
+  },
+  "Techcyte Quorum": {
+    "id": 35,
+    "jira_org": "Techcyte Quorum",
+    "mongo_site_key": null
+  },
+  "ARUP R&D": {
+    "id": 18,
+    "jira_org": "ARUP R&D",
+    "mongo_site_key": null
+  },
+  "NorDx": {
+    "id": 242,
+    "jira_org": "NorDx",
+    "mongo_site_key": "nordx--portland--001"
+  },
+  "EVIG": {
+    "id": 37,
+    "jira_org": "EVIG",
+    "mongo_site_key": null
+  },
+  "Mayo Dermatology": {
+    "id": 39,
+    "jira_org": "Mayo Dermatology",
+    "mongo_site_key": null
+  },
+  "Mayo MCS": {
+    "id": 40,
+    "jira_org": "Mayo MCS",
+    "mongo_site_key": null
+  },
+  "Pramana": {
+    "id": 43,
+    "jira_org": "Pramana",
+    "mongo_site_key": null
+  },
+  "PathGroup": {
+    "id": 143,
+    "jira_org": "PathGroup",
+    "mongo_site_key": null
+  },
+  "Techcyte Fairview": {
+    "id": 176,
+    "jira_org": "Techcyte Fairview",
+    "mongo_site_key": "techcyte--fairview--minneapolis--006"
+  },
+  "Caris Life Sciences": {
+    "id": 7,
+    "jira_org": "Caris Life Sciences",
+    "mongo_site_key": "caris--production--phoenix--002"
+  },
+  "Intermountain MHC": {
+    "id": 8,
+    "jira_org": "Intermountain MHC",
+    "mongo_site_key": "intermountain--salt-lake-city--001"
+  },
+  "Techcyte Gamelli DID-ESP": {
+    "id": 27,
+    "jira_org": "Techcyte Gamelli DID-ESP",
+    "mongo_site_key": null
+  },
+  "Techcyte University of Bern": {
+    "id": 41,
+    "jira_org": "Techcyte University of Bern",
+    "mongo_site_key": null
+  },
+  "TECHCYTE NA": {
+    "id": 211,
+    "jira_org": "TECHCYTE NA",
+    "mongo_site_key": "techcyte--salt-lake-city--001"
+  },
+  "ARUP Huntsman": {
+    "id": 210,
+    "jira_org": "ARUP Huntsman",
+    "mongo_site_key": null
+  },
+  "Cleveland Clinic": {
+    "id": 275,
+    "jira_org": "Cleveland Clinic",
+    "mongo_site_key": "cleveland-clinic--cleveland--001"
+  },
+  "Ironmountain Dallas": {
+    "id": 308,
+    "jira_org": "Ironmountain Dallas",
+    "mongo_site_key": null
+  },
+  "Myriad Genetics": {
+    "id": 341,
+    "jira_org": "Myriad Genetics",
+    "mongo_site_key": null
+  },
+  "Joint Pathology Center": {
+    "id": 342,
+    "jira_org": "Joint Pathology Center",
+    "mongo_site_key": "jpc--washington--001"
+  },
+  "Klinikum Ludwigshafen": {
+    "id": 343,
+    "jira_org": "Klinikum Ludwigshafen",
+    "mongo_site_key": "klinikum--ludwigshafen--001"
+  },
+  "TechCyte FDA UPMC": {
+    "id": 374,
+    "jira_org": "TechCyte FDA UPMC",
+    "mongo_site_key": null
+  },
+  "Moffitt Cancer Center": {
+    "id": 1441,
+    "jira_org": "Moffitt Cancer Center",
+    "mongo_site_key": "moffit--tampa--001"
+  },
+  "TEST-ORG-1": {
+    "id": 2819,
+    "jira_org": "TEST-ORG-1",
+    "mongo_site_key": null
+  },
+  "Fulgent Therapeutics/CSI": {
+    "id": 2786,
+    "jira_org": "Fulgent Therapeutics/CSI",
+    "mongo_site_key": "fulgent--atlanta--001"
+  },
+  "Techcyte Genesis": {
+    "id": 1477,
+    "jira_org": "Techcyte Genesis",
+    "mongo_site_key": null
+  },
+  "Techcyte Cytolab": {
+    "id": 1510,
+    "jira_org": "Techcyte Cytolab",
+    "mongo_site_key": "techcyte--cytolab--karlsruhe--003"
+  },
+  "Techcyte Endeavor Health": {
+    "id": 1511,
+    "jira_org": "Techcyte Endeavor Health",
+    "mongo_site_key": null
+  },
+  "Techcyte Mayo JAX": {
+    "id": 1512,
+    "jira_org": "Techcyte Mayo JAX",
+    "mongo_site_key": "mayo--jacksonville--002"
+  },
+  "Techcyte NIH": {
+    "id": 1513,
+    "jira_org": "Techcyte NIH",
+    "mongo_site_key": null
+  },
+  "Techcyte Quest Clifton": {
+    "id": 15,
+    "jira_org": "Techcyte Quest Clifton",
+    "mongo_site_key": null
+  },
+  "Techcyte Quest West Hills": {
+    "id": 1514,
+    "jira_org": "Techcyte Quest West Hills",
+    "mongo_site_key": null
+  },
+  "Techcyte Quest Marlboro": {
+    "id": 1515,
+    "jira_org": "Techcyte Quest Marlboro",
+    "mongo_site_key": null
+  },
+  "Techcyte University Hospital Health": {
+    "id": 1517,
+    "jira_org": "Techcyte University Hospital Health",
+    "mongo_site_key": null
+  },
+  "Techcyte Quest Miramar FL": {
+    "id": 1516,
+    "jira_org": "Techcyte Quest Miramar FL",
+    "mongo_site_key": null
+  },
+  "Techcyte University of Kansas": {
+    "id": 1518,
+    "jira_org": "Techcyte University of Kansas",
+    "mongo_site_key": null
+  },
+  "Techcyte Rush University": {
+    "id": 1551,
+    "jira_org": "Techcyte Rush University",
+    "mongo_site_key": null
+  },
+  "London Health Sciences": {
+    "id": 1584,
+    "jira_org": "London Health Sciences",
+    "mongo_site_key": null
+  },
+  "Techcyte Sonora Quest": {
+    "id": 1585,
+    "jira_org": "Techcyte Sonora Quest",
+    "mongo_site_key": null
+  },
+  "Techcyte Labopat Medica Santa Sofia": {
+    "id": 1618,
+    "jira_org": "Techcyte Labopat Medica Santa Sofia",
+    "mongo_site_key": null
+  },
+  "Techcyte OptiPath": {
+    "id": 21,
+    "jira_org": "Techcyte OptiPath",
+    "mongo_site_key": "techcyte--optipath--frankfurt--004"
+  },
+  "Radboud_UMC": {
+    "id": 2652,
+    "jira_org": "Radboud_UMC",
+    "mongo_site_key": null
+  },
+  "Duke University Hospital": {
+    "id": 2653,
+    "jira_org": "Duke University Hospital",
+    "mongo_site_key": null
+  },
+  "Siemens Healthineers": {
+    "id": 2654,
+    "jira_org": "Siemens Healthineers",
+    "mongo_site_key": null
+  },
+  "Sonic ProPath": {
+    "id": 1443,
+    "jira_org": "Sonic ProPath",
+    "mongo_site_key": null
+  },
+  "Spectrum Healthcare Partners": {
+    "id": 29,
+    "jira_org": "Spectrum Healthcare Partners",
+    "mongo_site_key": "spectrum-healthcare--portland--001"
+  },
+  "Stanford Health Care": {
+    "id": 1442,
+    "jira_org": "Stanford Health Care",
+    "mongo_site_key": "stanford--stanford--001"
+  },
+  "Techcyte Contra Costa Public Health Lab": {
+    "id": 1476,
+    "jira_org": "Techcyte Contra Costa Public Health Lab",
+    "mongo_site_key": null
+  },
+  "UC Davis Health": {
+    "id": 2687,
+    "jira_org": "UC Davis Health",
+    "mongo_site_key": null
+  },
+  "UCLA Healthcare": {
+    "id": 2720,
+    "jira_org": "UCLA Healthcare",
+    "mongo_site_key": null
+  },
+  "Techcyte EuroBio Scientific": {
+    "id": 2753,
+    "jira_org": "Techcyte EuroBio Scientific",
+    "mongo_site_key": null
+  },
+  "Pramana - Evident": {
+    "id": 2852,
+    "jira_org": "Pramana - Evident",
+    "mongo_site_key": null
+  }
+}

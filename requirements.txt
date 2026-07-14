@@ -1,0 +1,107 @@
+###############################################################################
+# Performance Bot Engine - Full Requirements
+#
+# NOTE: This is a Node.js + Ollama application (there is no Python runtime).
+# JavaScript dependencies are installed with `npm install` (see package.json).
+# This file is a complete, machine-agnostic checklist of everything the target
+# machine needs to run the app end to end.
+###############################################################################
+
+# =============================================================================
+# 1. SYSTEM RUNTIME
+# =============================================================================
+# Node.js >= 18   (tested on Node 22.x)          https://nodejs.org
+# npm    >= 9     (ships with Node.js)
+# Ollama >= 0.6.6 (required for Qwen3 models)     https://ollama.com/download
+# Git (optional, for cloning the repo)
+
+# =============================================================================
+# 2. LOCAL LLM (Ollama)
+# =============================================================================
+# Start the Ollama server:
+#     ollama serve
+#
+# Pull the ONE model used for everything (Qwen3 32B dense, ~20 GB at Q4):
+#     ollama pull qwen3:32b
+#
+# Hardware guidance for this model:
+#   - Ollama runs it as a HYBRID GPU+CPU model automatically: as many layers as
+#     fit go into GPU VRAM, the remainder stay in system RAM. No flag needed.
+#   - On a 12 GB VRAM GPU + large system RAM this splits across both.
+#   - Optional: set OLLAMA_NUM_GPU to pin how many layers live in VRAM.
+
+# =============================================================================
+# 3. NODE.JS DEPENDENCIES  (installed via `npm install`)
+# =============================================================================
+# ---- runtime dependencies ----
+# @tailwindcss/vite     ^4.1.14
+# @vitejs/plugin-react  ^5.0.4
+# dotenv                ^17.2.3
+# express               ^4.21.2
+# lucide-react          ^0.546.0
+# mongodb               ^7.5.0
+# motion                ^12.23.24
+# react                 ^19.0.1
+# react-dom             ^19.0.1
+# recharts              ^3.9.2
+# vite                  ^6.2.3
+#
+# ---- dev / build dependencies ----
+# @types/express        ^4.17.21
+# @types/node           ^22.14.0
+# autoprefixer          ^10.4.21
+# esbuild               ^0.25.0
+# tailwindcss           ^4.1.14
+# tsx                   ^4.21.0
+# typescript            ~5.8.2
+# vite                  ^6.2.3
+
+# =============================================================================
+# 4. ENVIRONMENT VARIABLES  (create a `.env` file - see .env.example)
+# =============================================================================
+# --- Ollama ---
+# OLLAMA_BASE_URL=http://localhost:11434
+# OLLAMA_MODEL=qwen3:32b
+# OLLAMA_TEMPERATURE=0.7
+# OLLAMA_NUM_CTX=8192
+# OLLAMA_NUM_GPU=            # blank = auto hybrid VRAM/RAM offload
+#
+# --- MongoDB (read-only data source) ---
+# MONGO_HOST=10.10.1.124
+# MONGO_PORT=27018
+# MONGO_USERNAME=pe_reader
+# MONGO_PASSWORD=perfReader123
+# MONGO_AUTH_SOURCE=admin
+# MONGO_DB=                       # optional; blank = auto-pick first user DB
+#
+# --- Jira Service Management (Atlassian Cloud) — READ ONLY ---
+# JIRA_URL=https://pramana.atlassian.net
+# JIRA_USER=sthapha@pramana.ai
+# JIRA_TOKEN=<valid Atlassian API token>   # create at id.atlassian.com
+# JIRA_PROJECT_KEY=               # optional: restrict board reads to one project
+#
+# --- JSM ticket search (query_jsm_tickets LLM tool) — READ ONLY ---
+# JIRA_PROJECTS=PRCS,TPS                  # projects the LLM may search
+# JIRA_EXCLUDED_TYPES=New Feature,Service Record   # issue types to exclude
+# (no default date — search spans all dates unless the user gives one)
+# Optional org_reference.json (project root): maps site aliases -> exact Jira
+# Organization names. If absent/missed, the live JSM org directory is used.
+
+# =============================================================================
+# 5. EXTERNAL SERVICES (network reachability required from the app machine)
+# =============================================================================
+# - MongoDB    : reachable at MONGO_HOST:MONGO_PORT (e.g. 10.10.1.124:27018)
+# - Jira Cloud : outbound HTTPS to JIRA_URL (e.g. https://pramana.atlassian.net)
+# - Ollama     : reachable at OLLAMA_BASE_URL (local by default)
+
+# =============================================================================
+# 6. RUN
+# =============================================================================
+#     npm install
+#     npm run dev            # dev server at http://localhost:3000
+#   or, for production:
+#     npm run build
+#     npm start
+#
+# Health/status check once running:
+#     curl http://localhost:3000/api/health

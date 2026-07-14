@@ -1,0 +1,136 @@
+{
+  "mongoConfig": {
+    "connectionString": "mongodb://localhost:27017/qwen_chatbot",
+    "databaseName": "qwen_chatbot",
+    "status": "disconnected",
+    "host": "localhost",
+    "port": 27017
+  },
+  "jsmConfig": {
+    "domain": "your-domain.atlassian.net",
+    "email": "your-email@example.com",
+    "apiToken": "JIRA_API_TOKEN_PLACEHOLDER",
+    "status": "disconnected"
+  },
+  "sessions": [
+    {
+      "id": "session-1784024624162",
+      "title": "link test",
+      "createdAt": "2026-07-14T10:23:44.162Z",
+      "messages": [
+        {
+          "id": "msg-u-1784024643929",
+          "role": "user",
+          "content": "Any tickets for Moffitt about scanner errors?",
+          "timestamp": "2026-07-14T10:24:03.929Z"
+        },
+        {
+          "id": "msg-a-1784024643929",
+          "role": "assistant",
+          "content": "No tickets matching your criteria were found. If you need further analysis or have other questions related to the database or current system performance, feel free to ask!",
+          "timestamp": "2026-07-14T10:24:03.929Z",
+          "experts": [
+            1,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "session-1784024360473",
+      "title": "t2",
+      "createdAt": "2026-07-14T10:19:20.473Z",
+      "messages": [
+        {
+          "id": "msg-u-1784024381561",
+          "role": "user",
+          "content": "Show me the most recent customer tickets created since 2026-06-01 across all sites. Just list a few.",
+          "timestamp": "2026-07-14T10:19:41.561Z"
+        },
+        {
+          "id": "msg-a-1784024381561",
+          "role": "assistant",
+          "content": "No tickets found in Jira Service Management that match your criteria for customers created since June 1, 2026.\n\nIf you need further analysis or have any other questions, feel free to ask!",
+          "timestamp": "2026-07-14T10:19:41.561Z",
+          "experts": [
+            8,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "session-1784024137781",
+      "title": "jsm test",
+      "createdAt": "2026-07-14T10:15:37.781Z",
+      "messages": [
+        {
+          "id": "msg-u-1784024163325",
+          "role": "user",
+          "content": "Are there any open Jira tickets for Cleveland Clinic about the robotic arm? Summarize them.",
+          "timestamp": "2026-07-14T10:16:03.325Z"
+        },
+        {
+          "id": "msg-a-1784024163327",
+          "role": "assistant",
+          "content": "No open Jira Service Management tickets for Cleveland Clinic related to the robotic arm were found in the current workspace.",
+          "timestamp": "2026-07-14T10:16:03.327Z",
+          "experts": [
+            8,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "session-1",
+      "title": "Welcome to Performance Bot",
+      "createdAt": "2026-07-14T10:14:09.127Z",
+      "messages": []
+    }
+  ],
+  "tickets": [
+    {
+      "key": "JSM-101",
+      "summary": "Enable real-time Qwen MoE response streaming",
+      "description": "Stream responses from the local Qwen3 30B MoE model to the React frontend via server-sent events (SSE).",
+      "priority": "Highest",
+      "status": "Done",
+      "assignee": "Sarvesh Thapa",
+      "reporter": "sthapha@pramana.ai",
+      "created": "2026-07-11T10:14:09.128Z",
+      "updated": "2026-07-13T10:14:09.128Z",
+      "comments": [
+        {
+          "author": "Sarvesh Thapa",
+          "text": "Streaming working flawlessly with SSE connection.",
+          "date": "2026-07-13T10:14:09.128Z"
+        }
+      ]
+    },
+    {
+      "key": "JSM-102",
+      "summary": "Connect local MongoDB instance database",
+      "description": "Verify MongoDB reader connection pools and collection catalog on the performance-engineering cluster.",
+      "priority": "High",
+      "status": "In Progress",
+      "assignee": "Sarvesh Thapa",
+      "reporter": "sthapha@pramana.ai",
+      "created": "2026-07-13T10:14:09.128Z",
+      "updated": "2026-07-14T10:14:09.128Z",
+      "comments": []
+    },
+    {
+      "key": "JSM-103",
+      "summary": "Design clean chat user interface components",
+      "description": "Build an elegant, modern, high-contrast messaging UI with expert routing indicators and ticket widgets.",
+      "priority": "Medium",
+      "status": "Selected for Development",
+      "assignee": "Sarvesh Thapa",
+      "reporter": "sthapha@pramana.ai",
+      "created": "2026-07-14T05:14:09.128Z",
+      "updated": "2026-07-14T05:14:09.128Z",
+      "comments": []
+    }
+  ]
+}

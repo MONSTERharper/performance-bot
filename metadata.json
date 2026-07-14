@@ -1,0 +1,6 @@
+{
+  "name": "Qwen Chat Engine",
+  "description": "Advanced conversational chatbot platform featuring a Qwen 3.5 MoE interface, local MongoDB sync controls, and integrated Jira Service Management ticket tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
